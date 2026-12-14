@@ -1,0 +1,132 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Introduction",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Data Types",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Scope and Extent",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Type Specifiers",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Program Structure",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Predicates",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Control Structure",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Macros",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Declarations",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Symbols",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Packages",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Numbers",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Characters",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Sequences",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Lists",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Hash Tables",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Arrays",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Strings",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Structures",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. The Evaluator",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Streams",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Input and Output",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. The File System Interface",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. Errors",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. Miscellaneous Features",
+    "part": "Chapters 17–25"
+  }
+]
